@@ -1,0 +1,39 @@
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+button {
+  background-color: aliceblue;
+  border: 1px solid black;
+  border-radius: 0.5em;
+  padding: 0.5em 1em;
+}
+
+.infinite-scroll {
+  height: 300px;
+  background-color: aliceblue;
+  border: 1px solid black;
+  border-radius: 1em;
+  width: 100%;
+  max-width: 30em;
+  margin-bottom: 1em;
+}
+
+.item {
+  padding: 1em;
+  border-bottom: 1px solid black;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.loading-component {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+}
